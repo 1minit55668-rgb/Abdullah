@@ -1,0 +1,22 @@
+{
+  "short_name": "হিজামা সেন্টার",
+  "name": "চাঁদপুর হিজামা সেন্টার - পেশেন্ট ম্যানেজমেন্ট ও থেরাপিস্ট ড্যাশবোর্ড",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#064E3B",
+  "theme_color": "#047857",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "bn"
+}

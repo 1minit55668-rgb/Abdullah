@@ -1,0 +1,6 @@
+{
+  "name": "চাঁদপুর হিজামা সেন্টার",
+  "description": "চাঁদপুর হিজামা সেন্টার - প্রফেশনাল হিজামা থেরাপি পেশেন্ট ম্যানেজমেন্ট ও ডিসিশন সাপোর্ট সিস্টেম (থেরাপিস্ট: মুহা. আব্দুল্লাহ)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
